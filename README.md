@@ -14,7 +14,6 @@ The report is a single-page dashboard with interactive **Region** and **Country*
 - **Geographic performance:** Sales by State and Region, plus a map of Profit by location
 - **Regional comparison:** Quantity by Region and Sales versus Profit by Region
 
-The report uses the **Tidal** Power BI theme. Selecting a region or country lets you explore the same views in context and compare how the product mix and performance change.
 
 ## Business questions to explore
 
@@ -28,7 +27,7 @@ The report uses the **Tidal** Power BI theme. Selecting a region or country lets
 
 The PBIX contains an embedded Power BI data model based on the `Amazon Store Sales Data.xlsx` source workbook. The report uses fields including **Sales, Profit, Quantity, Returns, Category, Sub-Category, Product Name, Segment, Region, Country, State,** and **City**.
 
-Sales, Profit, Quantity, and Returns are presented as aggregated values in the report. Interpret results within the context and quality of the source dataset; this project does not claim audited financial results or causal findings.
+Sales, Profit, Quantity, and Returns are presented as aggregated values in the report. Interpret results within the context and quality of the source dataset.
 
 ## Tools & skills demonstrated
 
@@ -43,7 +42,7 @@ Sales, Profit, Quantity, and Returns are presented as aggregated values in the r
 2. Open it with **Microsoft Power BI Desktop**.
 3. Use the Region and Country slicers to explore the report.
 
-The `.pbix` file includes the report and its embedded model. The original Excel workbook is not distributed separately.
+
 
 ## Repository contents
 
@@ -54,4 +53,3 @@ The `.pbix` file includes the report and its embedded model. The original Excel 
 
 ---
 
-Created as a portfolio project to demonstrate practical data analytics and business intelligence skills.
